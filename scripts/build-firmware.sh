@@ -3,7 +3,8 @@
 # from NumWorks' official sources.
 #
 #   1. downloads Epsilon from github.com/numworks/epsilon at the pinned commit
-#   2. applies patches/psp-os-epsilon.patch (PSP XMB menu, icons, animations)
+#   2. applies patches/psp-os-epsilon.patch (PSP XMB menu, icons, animations, lock screen)
+#      and generates the wallpaper + quotes header from assets/
 #   3. compiles the userland for slot B of the n0120, n0115 and n0110
 #      (third-party apps allowed); MODELS=n0120 to build only one
 #   4. fills installer/ with what the one-click installer needs:
@@ -52,11 +53,15 @@ git -C "$SRC" clean -fdq -e output -e .venv
 say "2/5  Application du patch PSP-OS"
 git -C "$SRC" apply --whitespace=nowarn "$ROOT/patches/psp-os-epsilon.patch"
 
-say "3/5  Environnement Python de compilation"
+say "3/5  Environnement Python, fond d'écran et citations"
 [ -x "$VENV/bin/python3" ] || python3 -m venv "$VENV"
 "$VENV/bin/pip" -q install setuptools lz4 pypng pyelftools stringcase parse rich black
 ln -sfn "$VENV" "$SRC/.venv"
 ln -sfn ../.venv "$SRC/epsilon/.venv"
+# Wallpaper + lock-screen quotes (assets/) -> a header compiled into the home app
+"$VENV/bin/python3" "$ROOT/scripts/gen-lockscreen.py" "$ROOT/assets/wallpaper.png" \
+  "$ROOT/assets/quotes.txt" "$SRC/epsilon/apps/home/psp/lockscreen_data.h" \
+  "$SRC/shared/kandinsky/fonts/code_points.h"
 
 say "4/5  Compilation de PSP-OS ($MODELS, slot B) : quelques minutes par modèle"
 mkdir -p "$OUT/firmware" "$OUT/numworks/eadk" "$OUT/games"

@@ -2,7 +2,7 @@
 
 **PSP-OS remplace l'écran d'accueil de la calculatrice NumWorks (n0110, n0115 ou n0120) par un
 menu inspiré du XMB de la PSP** : les catégories à l'horizontale, les applis à
-la verticale, le fond bleu avec ses lignes de lumière qui ondulent, et une
+la verticale, ton fond d'écran en arrière-plan, et une
 catégorie **Jeux** pour tes applis `.nwa`.
 
 ![Aperçu de PSP-OS](docs/apercu.png)
@@ -15,8 +15,15 @@ catégorie **Jeux** pour tes applis `.nwa`.
   Statistiques, Extra, Jeux) ; ◀ ▶ changent de catégorie, ▲ ▼ d'appli, OK ou
   EXE lancent l'appli. L'appli précédente remonte au-dessus de la ligne des
   catégories, comme sur la console.
-- **Animations** : fond animé (quatre lignes de lumière qui ondulent et
-  dérivent), glissement des catégories, défilement des applis, halo qui
+- **Fond d'écran** : `assets/wallpaper.png` (assombri derrière le menu pour
+  que les icônes restent lisibles). Remplace l'image par la tienne et
+  recompile.
+- **Écran de verrouillage** : quand la calculatrice sort de veille (touche
+  On/Off), elle affiche le fond d'écran avec une citation de
+  `assets/quotes.txt` (une par ligne, une différente à chaque réveil) et
+  « - Raphael Glucksmann » en bas à droite. N'importe quelle touche
+  déverrouille ; sans toucher à rien, elle se rendort au bout de 20 s.
+- **Animations** : glissement des catégories, défilement des applis, halo qui
   « respire » autour de la sélection, fondu à l'ouverture du menu.
 - **19 icônes dessinées pour le projet**, blanches avec un halo lumineux
   (générées par `apps/home/psp/gen_icons.py`, dans le patch).
@@ -133,7 +140,8 @@ les vérifier, puis installe PSP-OS et le démarre.
 
 | Fichier | Rôle |
 | --- | --- |
-| `patches/psp-os-epsilon.patch` | le menu XMB (`apps/home`), les icônes, les animations (`escher`), la barre bleue |
+| `patches/psp-os-epsilon.patch` | le menu XMB (`apps/home`), les icônes, les animations (`escher`), la barre bleue, l'écran de verrouillage |
+| `assets/wallpaper.png`, `assets/quotes.txt` | le fond d'écran et les citations ; `scripts/gen-lockscreen.py` les transforme en en-tête C++ à la compilation (image réduite à 160x120, agrandie x2 à l'affichage) |
 | `scripts/build-firmware.sh` | télécharge Epsilon, applique le patch, compile, prépare l'installateur |
 | `installer/server.py` | serveur local (127.0.0.1 uniquement) de l'installateur, Mac et Windows |
 | `installer/dfu_launch.py` | lance l'outil DFU de NumWorks avec libusb (Homebrew ou `libusb-package`) et les correctifs Windows de NumSocial |
