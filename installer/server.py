@@ -134,10 +134,15 @@ def link_games_cmd(*args):
     return [PYTHON, str(LINK_GAMES), *args]
 
 
+LAST_DFU_ERROR = ""
+
+
 def dfu_query(flag):
+    global LAST_DFU_ERROR
     code, out = dfu(flag, timeout=20)
     lines = [l.strip() for l in out.strip().splitlines() if l.strip()]
     if code != 0 or not lines or "Error" in out:
+        LAST_DFU_ERROR = lines[-1] if lines else f"code {code}, aucune réponse"
         return None
     return lines[-1]
 
@@ -158,7 +163,8 @@ def calculator_status(wait=False):
             status = {"connected": False}
         else:
             slot = dfu_query("--inactive_slot")
-            status = {"connected": True, "model": model, "inactiveSlot": slot}
+            status = {"connected": True, "model": model, "inactiveSlot": slot,
+                      "slotError": LAST_DFU_ERROR if slot is None else ""}
         LAST_STATUS = status
         return dict(status)
     finally:

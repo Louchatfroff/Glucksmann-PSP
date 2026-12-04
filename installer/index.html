@@ -117,6 +117,7 @@
     <ol class="how">
       <li>Branche la calculatrice en USB.</li>
       <li>Si elle est sur PSP-OS, appuie sur <b>Reset</b> au dos : elle revient sur le système officiel (slot A).</li>
+      <li>Si <b>Reset</b> ne change rien, ton système officiel est dans le slot B (NumWorks alterne les slots à chaque mise à jour) : refais la mise à jour sur numworks.com, il ira dans le slot A.</li>
       <li>Attends que le voyant ci-dessus passe au vert, puis clique sur <b>Installer</b>.</li>
     </ol>
   </section>
@@ -163,7 +164,8 @@ function renderCalc() {
   if (installing || c.connected === null) { text.textContent = installing ? "Installation…" : "Recherche…"; return; }
   if (!c.connected) { dot.classList.add("err"); text.textContent = "Calculatrice non détectée"; }
   else if (!MODELS_OK.includes(c.model)) { dot.classList.add("err"); text.textContent = `Modèle ${c.model} non supporté`; }
-  else if (c.inactiveSlot !== "B") { dot.classList.add("warn"); text.textContent = "Sur PSP-OS : appuie sur Reset"; }
+  else if (c.inactiveSlot === "A") { dot.classList.add("warn"); text.textContent = "Le système tourne sur le slot B : Reset, sinon mets à jour sur numworks.com"; }
+  else if (c.inactiveSlot !== "B") { dot.classList.add("warn"); text.textContent = `État de la calculatrice non reconnu : ${c.slotError || "?"}`; }
   else { dot.classList.add("ok"); text.textContent = `${c.model} prête (slot A officiel)`; }
 }
 
