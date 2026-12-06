@@ -23,13 +23,13 @@ pub struct AcState {
     pub off: u8,
     pub base: u8,
     pub rev: bool,
-    pub revq: [u8; 10],
+    pub revq: [u16; 10],
     pub right: u8,
     pub total: u8,
     pub verdict: u8,
     pub pct: u8,
     pub answer_len: u8,
-    pub done: [u8; 16],
+    pub done: [u8; 32],
     pub line: [Move; MAX_LINE],
     pub san: [[u8; 8]; MAX_LINE],
     pub san_len: [u8; MAX_LINE],
@@ -59,7 +59,7 @@ impl AcState {
             verdict: 0,
             pct: 0,
             answer_len: 0,
-            done: [0; 16],
+            done: [0; 32],
             line: [0; MAX_LINE],
             san: [[0; 8]; MAX_LINE],
             san_len: [0; MAX_LINE],
@@ -89,11 +89,11 @@ impl Game {
     }
 
     fn ac_is_done(&self, flat: usize) -> bool {
-        (self.ac.done[(flat >> 3) & 15] >> (flat & 7)) & 1 == 1
+        (self.ac.done[(flat >> 3) & 31] >> (flat & 7)) & 1 == 1
     }
 
     fn ac_set_done(&mut self, flat: usize) {
-        self.ac.done[(flat >> 3) & 15] |= 1 << (flat & 7);
+        self.ac.done[(flat >> 3) & 31] |= 1 << (flat & 7);
     }
 
     fn ac_level_progress(&self, l: usize) -> (u32, u32) {
@@ -520,13 +520,13 @@ impl Game {
     }
 
     fn ac_start_revision(&mut self) {
-        let total = academy::quiz_count().min(255);
+        let total = academy::quiz_count().min(65535);
         if total < 10 {
             return;
         }
         let mut n = 0usize;
         while n < 10 {
-            let r = (self.s.rand() as usize % total) as u8;
+            let r = (self.s.rand() as usize % total) as u16;
             if !self.ac.revq[..n].contains(&r) {
                 self.ac.revq[n] = r;
                 n += 1;

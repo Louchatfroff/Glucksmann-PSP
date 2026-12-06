@@ -326,6 +326,6 @@ fn academy_revision_tire_dix_questions() {
 
 #[test]
 fn le_cours_a_assez_de_questions_pour_la_revision() {
-    assert!(academy::quiz_count() >= 10 && academy::quiz_count() <= 255);
-    assert_eq!(academy::level_count(), 12);
+    assert!(academy::quiz_count() >= 10 && academy::quiz_count() <= 65535);
+    assert!(academy::level_count() >= 12);
 }

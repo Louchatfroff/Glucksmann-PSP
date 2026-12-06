@@ -36,10 +36,10 @@ Le `.nwa` n'est pas commité (voir `.gitignore`).
 
 | Élément | Taille |
 |---|---|
-| Fichier `numchess.nwa` | 222 Ko |
-| Binaire final lié par `nwlink nwa-bin` | 124 Ko |
-| Code | 43,6 Ko |
-| Constantes (cours 70,7 Ko, icône 5,6 Ko) | 80,3 Ko |
+| Fichier `numchess.nwa` | 281 Ko |
+| Binaire final lié par `nwlink nwa-bin` | 186 Ko |
+| Code | 42,6 Ko |
+| Constantes (cours 133,7 Ko, icône 5,6 Ko) | 143,3 Ko |
 | RAM statique | 54,9 Ko |
 
 La RAM statique contient la table de transposition (24 Ko), l'historique de partie, la pile de coups de la recherche et les sprites. La zone de RAM des applis externes n'a pas été mesurée sur la calculatrice.
@@ -70,7 +70,7 @@ Le second test calcule une table de niveaux à partir d'un classement Bradley-Te
 
 ## Academy
 
-Cours en 12 niveaux, lu directement dans `engine/academy/cours.txt` (format et validation : `engine/academy/LISEZMOI.md`).
+Cours en 19 niveaux, lu directement dans `engine/academy/cours.txt` (format et validation : `engine/academy/LISEZMOI.md`).
 
 | Niveau | Sujet |
 |---|---|
@@ -86,10 +86,17 @@ Cours en 12 niveaux, lu directement dans `engine/academy/cours.txt` (format et v
 | 10 | Ouvertures indiennes et de flanc : Nimzo-indienne, Slave, anglaise, Grünfeld, Catalane |
 | 11 | Finales : roi actif, opposition, règle du carré, mats de base, majorité de pions |
 | 12 | Plans, tactique et révision : plan de milieu de partie, motifs, calcul, examen final |
+| 13 | Caro-Kann : échange, Panov-Botvinnik, avance (classique, Short, Tal), classique avec h4, Karpov, gambit Alien, deux cavaliers, fantaisie |
+| 14 | Sicilienne, lignes ouvertes : Najdorf, Dragon, Scheveningen, Richter-Rauzer, Sveshnikov, Taimanov |
+| 15 | Anti-Siciliennes : Alapin, Grand Prix, fermée, Smith-Morra, Rossolimo |
+| 16 | Système de Londres : montage, contre ...c5, contre l'Est-indienne, contre ...Bf5, plans |
+| 17 | Défense française : avance, McCutcheon, Winawer, Tarrasch, échange, attaque indienne du roi, Rubinstein |
+| 18 | Gambits e4 : Evans (accepté et refusé), gambit du roi et Falkbeer, danois, viennois, Foie grillé, letton |
+| 19 | Gambits d4 : dame accepté, Albin (piège de Lasker), Budapest, Englund, Blackmar-Diemer, Benko |
 
-Volume actuel : 64 leçons, 118 quiz, 24 lignes d'ouverture (461 coups), 17 diagrammes, environ 12 600 mots (70 Ko). Chaque niveau finit par un examen. Chaque ligne se lit coup par coup, puis se rejoue de mémoire. Un mode Révision tire 10 questions au hasard dans tous les quiz.
+Volume actuel : 118 leçons, 194 quiz, 72 lignes d'ouverture (1 276 coups), 17 diagrammes, environ 23 200 mots (134 Ko). Chaque niveau finit par un examen. Chaque ligne se lit coup par coup, puis se rejoue de mémoire. Un mode Révision tire 10 questions au hasard dans tous les quiz.
 
-Durée estimée pour tout finir : 3 à 5 heures (lecture, quiz, lignes à rejouer). C'est une estimation faite avec le nombre de mots et de questions. Elle n'a pas été mesurée avec un élève.
+Durée estimée pour tout finir : 7 à 10 heures (lecture, quiz, lignes à rejouer). C'est une estimation faite avec le nombre de mots, de questions et de coups. Elle n'a pas été mesurée avec un élève.
 
 Limites :
 

@@ -17,7 +17,7 @@ Chaque bloc commence par une ligne `@type`. Le texte qui suit appartient au bloc
 
 Une position est une FEN, ou `startpos` suivi de coups : `startpos e2e4 e7e5 g1f3`. Les coups sont au format UCI (`e2e4`, `a7a8q`).
 
-Le drapeau `t` veut dire tactique : la réponse doit être le meilleur coup. Le drapeau `e` veut dire finale : même contrôle, avec une recherche plus profonde. Le drapeau `s` veut dire stratégique : la réponse est un choix pédagogique.
+Le drapeau `t` veut dire tactique : la réponse doit être le meilleur coup. Le drapeau `e` veut dire finale : même contrôle, avec une recherche plus profonde. Le drapeau `p` veut dire piège nommé : seule la légalité est contrôlée, car le coup n'est pas le meilleur selon le moteur (exemple : le sacrifice du Foie grillé). Le drapeau `s` veut dire stratégique : la réponse est un choix pédagogique.
 
 Le texte est en ASCII, sans accent, car la police de la calculatrice n'est pas garantie pour les accents. Une page tient en 42 caractères par ligne. Le texte à côté d'un échiquier tient en 20 caractères par ligne.
 

@@ -25,7 +25,7 @@ fn finish(errors: Vec<String>) {
 fn structure_du_cours() {
     let n = level_count();
     assert!(n >= 1);
-    assert!(lesson_total() <= 128, "plus de 128 lecons : agrandir AcState.done");
+    assert!(lesson_total() <= 256, "plus de 256 lecons : agrandir AcState.done");
     let mut errors = Vec::new();
     for l in 0..n {
         if level_title(l).len() > 30 {
@@ -178,7 +178,7 @@ fn quiz_verifies_par_le_moteur() {
             continue;
         }
         let (spec, oks, flag) = (parts[0], parts[1], parts[2]);
-        if flag != "t" && flag != "s" && flag != "e" {
+        if flag != "t" && flag != "s" && flag != "e" && flag != "p" {
             errors.push(format!("drapeau de quiz : {flag}"));
             continue;
         }
@@ -200,6 +200,10 @@ fn quiz_verifies_par_le_moteur() {
         }
         if bad || ok_moves.is_empty() {
             errors.push(format!("quiz sans reponse valable : {spec}"));
+            continue;
+        }
+        if flag == "p" {
+            count += 1;
             continue;
         }
         s.reset();

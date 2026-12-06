@@ -1551,3 +1551,1616 @@ Kd2 ou Kd1 : le roi entre dans le carre.
 Trouvez le piege de Legal.
 --
 Nxe5! Si Bxd1, alors Bxf7+ Ke7 et Nd5 est mat.
+
+@level Caro-Kann : toutes les lignes
+
+@lesson Plan general de la Caro-Kann
+@page
+Apres 1.e4 c6 2.d4 d5, les blancs ont six choix au 3e coup. Chaque choix donne une partie differente.
+
+3.Nc3 : variante classique. Les noirs prennent e4 puis sortent le fou c8.
+3.e5 : variante d'avance. Le pion blanc gagne de l'espace. Les noirs sortent le fou en f5.
+3.exd5 : variante d'echange. Les noirs reprennent avec cxd5. La structure est symetrique.
+3.Nd2 : proche de la classique.
+3.f3 : la fantaisie. Les blancs tiennent e4.
+2.Nc3 : les deux cavaliers.
+
+Idee commune des noirs : sortir le fou c8 avant de jouer e6. Ce fou est la piece qui pose probleme dans la francaise.
+
+@lesson Variante d'echange
+@page
+3.exd5 cxd5 4.Bd3 : les blancs echangent le pion e et developpent le fou. La structure est symetrique, mais les noirs ont une tache : le fou c8.
+
+Plan des noirs : Nc6, Nf6, puis Bg4 pour sortir le fou avant e6. Plan des blancs : Bf4 pour echanger le bon fou noir, Qb3 pour presser b7, puis Nd2 et Ngf3.
+
+Le coup Bg4 est le point cle : le fou noir sort avant que e6 l'enferme.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4d5|Variante d'echange.
+c6d5|Les noirs reprennent. Structure symetrique.
+f1d3|Le fou se developpe et vise h7.
+b8c6|Le cavalier se developpe et presse d4.
+c2c3|Les blancs protegent d4.
+g8f6|Le cavalier se developpe.
+c1f4|Le fou sort avant e3.
+c8g4|Le fou noir sort avant e6. C'est l'idee centrale.
+d1b3|La dame presse b7 et d5.
+d8d7|La dame protege b7 et d5.
+b1d2|Le cavalier se developpe.
+e7e6|Maintenant e6 ferme le centre sans mal.
+g1f3|Les blancs developpent.
+f8d6|Les noirs echangent les fous.
+f4d6|Les blancs echangent.
+d7d6|La dame reprend.
+e1g1|Les blancs roquent.
+e8g8|Les noirs roquent. Egalite.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 f1d3 b8c6 c2c3 g8f6 c1f4|c8g4|s
+Variante d'echange. Quel coup sort le fou c8 avant e6 ?
+--
+Bg4 sort le fou hors de la chaine de pions. Apres e6, il serait enferme. Bf5 perd une piece ici : le fou d3 le prend et rien ne reprend.
+
+@lesson Attaque Panov-Botvinnik
+@page
+3.exd5 cxd5 4.c4 : les blancs attaquent d5 tout de suite. C'est l'attaque Panov-Botvinnik.
+
+Apres 4...Nf6 5.Nc3 e6 6.Nf3 Be7 7.cxd5 Nxd5, on obtient une position avec un pion isole blanc en d4. Les blancs ont de l'activite et des pieces qui visent le roi. Les noirs ont une structure saine et un cavalier en d5.
+
+Plan des blancs : Bd3, le roque, Re1, puis une attaque sur le roi. Plan des noirs : Nc6, le roque, puis echanges pour attaquer le pion d4.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4d5|Echange.
+c6d5|Les noirs reprennent.
+c2c4|Attaque Panov-Botvinnik : le pion attaque d5.
+g8f6|Le cavalier garde d5.
+b1c3|Le cavalier attaque d5.
+e7e6|Les noirs gardent d5 avec un pion.
+g1f3|Les blancs developpent.
+f8e7|Les noirs sortent le fou et preparent le roque.
+c4d5|Les blancs echangent.
+f6d5|Le cavalier reprend et va vers le centre.
+f1d3|Le fou vise h7.
+b8c6|Le cavalier presse d4.
+e1g1|Les blancs roquent.
+e8g8|Les noirs roquent.
+f1e1|La tour prend la colonne e. Le pion d4 est isole.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 c2c4 g8f6 b1c3 e7e6 g1f3 f8e7 c4d5 f6d5|f1d3 f1c4|s
+Panov-Botvinnik. Quel fou developpe les blancs ?
+--
+Bd3 et Bc4 sortent le fou avec une menace. Les blancs ont un pion isole en d4. Ils doivent etre actifs.
+
+@lesson Variante d'avance
+@page
+3.e5 : le pion blanc prend de l'espace et attaque le fou c8. Les noirs sortent le fou en f5 sans attendre. C'est le point de la variante.
+
+Apres 4.Nf3 e6 5.Be2 c5, les noirs attaquent la base de la chaine d4-e5. Les blancs jouent Be3 pour proteger d4.
+
+Plan des noirs : c5, Nc6, Qb6, puis pression sur d4. Plan des blancs : Be3, Nbd2 ou c3, et une attaque a l'aile roi.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4e5|Variante d'avance.
+c8f5|Le fou sort tout de suite. C'est le but.
+g1f3|Le cavalier se developpe.
+e7e6|Le pion ferme le centre. Le fou f5 est deja sorti.
+f1e2|Le fou se prepare au roque.
+c6c5|Les noirs attaquent la base de la chaine blanche.
+c1e3|Le fou protege d4.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+b8d7|Le cavalier se developpe vers e7 ou b6.
+b1d2|Le cavalier se developpe.
+g8e7|Le cavalier se prepare a aller en g6 ou c6.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 g1f3 e7e6|f1e2|s
+Variante d'avance. Quel coup de developpement est typique ?
+--
+Be2 prepare le roque. Le fou noir f5 est sorti. Il reste actif.
+
+@lesson Avance : Short et Tal
+@page
+Deux idees agressives contre la variante d'avance.
+
+La variante Short : 4.Nc3 e6 5.g4. Les blancs chassent le fou f5 avec g4. Le fou noir doit aller en g6. Les blancs lancent ensuite h4 pour l'attaquer.
+
+L'attaque Tal : 4.h4. Le pion h attaque tout de suite. Apres 4...h6 5.g4 Bd7, les blancs ont plus d'espace, mais le roi blanc est expose.
+
+Dans les deux cas, les noirs frappent le centre blanc avec c5.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4e5|Variante d'avance.
+c8f5|Le fou sort.
+b1c3|Variante Short : le cavalier prepare g4.
+e7e6|Les noirs ferment le centre.
+g2g4|Le pion chasse le fou.
+f5g6|Le fou va en g6. Il est en surete pour l'instant.
+g1e2|Le cavalier prepare Nf4.
+c6c5|Les noirs frappent le centre.
+h2h4|Les blancs menacent h5 pour piege le fou.
+h7h6|Le pion h6 empeche Ng5.
+e2f4|Le cavalier attaque le fou g6.
+g6h7|Le fou se retire en h7. Position tendue.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4e5|Variante d'avance.
+c8f5|Le fou sort.
+h2h4|L'attaque Tal : le pion h attaque.
+h7h6|Le pion h6 prepare g5 pour le fou.
+g2g4|Le pion chasse le fou.
+f5d7|Le fou se retire en d7.
+g1e2|Le cavalier se developpe sans bloquer le fou.
+c6c5|Les noirs attaquent la base de la chaine.
+c2c3|Les blancs protegent d4.
+b8c6|Les noirs ajoutent une attaque sur d4.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 b1c3 e7e6 g2g4|f5g6|s
+Variante Short. Le pion g4 attaque le fou. Ou va-t-il ?
+--
+Bg6 garde le fou sur la diagonale c2-h7. Apres h4, il faudra le garder. Bxg4 perd une piece apres Nxd5 ou Qxg4 selon la position.
+
+@lesson Classique : h4 et Cavalier g3
+@page
+3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6 6.h4 : c'est la ligne principale de la classique. Le pion h menace h5, qui piegerait le fou g6.
+
+Les noirs jouent 6...h6 : c'est le coup clef. Apres 7.Nf3 Nd7 8.h5 Bh7 9.Bd3 Bxd3 10.Qxd3 e6, la position est solide. Les noirs ont echange leur fou, la piece qui posait probleme.
+
+Plan des blancs : Bf4, le grand roque et une attaque a l'aile roi. Plan des noirs : Qc7, Ngf6 et le grand roque.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1c3|Variante classique.
+d5e4|Les noirs prennent e4.
+c3e4|Le cavalier reprend.
+c8f5|Le fou sort avant e6.
+e4g3|Le cavalier attaque le fou.
+f5g6|Le fou se retire.
+h2h4|Le pion h menace h5.
+h7h6|Coup clef : le pion h6 empeche le cavalier d'aller en g5.
+g1f3|Le cavalier se developpe.
+b8d7|Le cavalier se developpe.
+h4h5|Le pion attaque le fou.
+g6h7|Le fou se retire en h7.
+f1d3|Les blancs echangent les fous.
+h7d3|Les noirs echangent.
+d1d3|La dame reprend.
+e7e6|Les noirs ferment le centre. Le fou c8 est deja sorti.
+c1f4|Le fou sort.
+d8a5|Echec ! La dame attaque le fou f4.
+f4d2|Le fou revient.
+a5c7|La dame se place sur c7.
+e1c1|Le grand roque.
+g8f6|Les noirs developpent.
+g3e4|Le cavalier echange pour liberer la position.
+e8c8|Les noirs roquent aussi. Position equilibree.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4|h7h6|s
+Les blancs menacent h5. Quel coup noir est clef ?
+--
+h6 prepare Bh7 apres h5. Il empeche aussi Ng5. Sans h6, h5 piege le fou.
+
+@lesson Variante Karpov
+@page
+3.Nc3 dxe4 4.Nxe4 Nd7 : la variante Karpov. Les noirs preparent Ngf6 pour echanger les cavaliers sans doubler les pions.
+
+Apres 5.Ng5 Ngf6 6.Bd3 e6 7.N1f3 Bd6 8.Qe2 h6 9.Ne4 Nxe4 10.Qxe4 Qc7, la position est tres saine.
+
+Differences avec 4...Bf5 : le fou c8 reste chez lui, mais il pourra sortir plus tard avec e5 ou b6. Cette ligne est tres solide mais moins active.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1c3|Variante classique.
+d5e4|Les noirs prennent e4.
+c3e4|Le cavalier reprend.
+b8d7|Variante Karpov : Ngf6 viendra sans pions doubles.
+e4g5|Le cavalier attaque f7 et prepare Qe2.
+g8f6|Le cavalier se developpe.
+f1d3|Le fou vise h7.
+e7e6|Le pion ouvre le fou f8.
+g1f3|Le cavalier se developpe.
+f8d6|Le fou se developpe.
+d1e2|La dame se place.
+h7h6|Le pion h6 chasse le cavalier.
+g5e4|Le cavalier se retire.
+f6e4|Les noirs echangent.
+e2e4|La dame reprend.
+d8c7|La dame protege le centre. Position solide.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 e4g5 g8f6|f1d3 g1f3|s
+Variante Karpov. Quel coup de developpement convient aux blancs ?
+--
+Bd3 et Nf3 developpent une piece. Les noirs preparent e6 et Bd6.
+
+@lesson Le gambit Alien
+@page
+Le gambit Alien : 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Ng5. Le cavalier attaque f7 avec une idee de piege. Il a ete popularise sur Internet par un joueur nomme Witty_Alien.
+
+Apres 5...h6 6.Nxf7, les blancs donnent un cavalier pour un pion. La ligne est consideree comme douteuse : les noirs ont une piece de plus. Mais elle donne des positions piegeuses, surtout en partie rapide.
+
+Regle pour les noirs : prenez le cavalier avec le roi (Kxf7) et gardez votre sang-froid. Puis developpez vos pieces et mettez le roi a l'abri. L'objectif : defendre avec precision et garder la piece de plus.
+
+Les coups apres 6...Kxf7 ne sont pas dans ce cours : les sources que j'ai pu lire ne les donnent pas en detail.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1c3|Variante classique.
+d5e4|Les noirs prennent e4.
+c3e4|Le cavalier reprend.
+g8f6|Le cavalier attaque le cavalier e4.
+e4g5|Le gambit Alien. Le cavalier vise f7 et h7.
+h7h6|Les noirs attaquent le cavalier.
+g5f7|Sacrifice : le cavalier prend f7. Il est attaque par le roi.
+e8f7|Les noirs prennent le cavalier. Ils ont une piece de plus.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4g5 h7h6 g5f7|e8f7|s
+Gambit Alien. Les blancs donnent un cavalier en f7. Que jouent les noirs ?
+--
+Kxf7 prend le cavalier. Les noirs ont une piece de plus. Le roi est un peu expose, mais il peut se mettre a l'abri avec precision.
+
+@lesson Deux cavaliers et fantaisie
+@page
+Deux choix moins courants pour les blancs.
+
+2.Nc3 d5 3.Nf3 : les deux cavaliers. Si les blancs jouent Nf3 puis h3, les noirs peuvent sortir Bg4 sans danger. Apres Bxf3 Qxf3, la position est egale.
+
+3.f3 : la fantaisie. Le pion f3 garde e4. Apres 3...e6 4.Nc3 Nf6 5.Bg5, les blancs prennent de l'espace. Mais le roi blanc perd son abri.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+b1c3|Les deux cavaliers : le cavalier soutient d4 et e4.
+d7d5|Les noirs frappent le centre.
+g1f3|Le deuxieme cavalier se developpe.
+c8g4|Le fou sort avant e6.
+h2h3|Le pion attaque le fou.
+g4f3|Le fou echange sans perdre de temps.
+d1f3|La dame reprend.
+e7e6|Les noirs ferment le centre.
+d2d3|Le pion ouvre le fou c1.
+g8f6|Position egale.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c6|La Caro-Kann.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+f2f3|La fantaisie : le pion f3 garde e4.
+e7e6|Les noirs ferment le centre.
+b1c3|Le cavalier se developpe.
+g8f6|Le cavalier attaque e4.
+c1g5|Le fou cloue le cavalier f6.
+d5e4|Les noirs prennent e4.
+f3e4|Les blancs reprennent.
+h7h6|Le pion h6 attaque le fou.
+@quiz startpos e2e4 c7c6 b1c3 d7d5 g1f3|c8g4|s
+Les deux cavaliers. Quel coup sort le fou c8 ?
+--
+Bg4 sort le fou avant e6. Si h3, Bxf3 puis Qxf3 : les noirs ont deja developpe leur fou.
+
+@lesson Examen Caro-Kann
+@quiz startpos e2e4 c7c6 d2d4 d7d5 e4e5|c8f5|s
+Variante d'avance. Sortez le fou c8.
+--
+Bf5 sort le fou avant e6.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6 h2h4|h7h6|s
+Classique. Les blancs menacent h5. Quel coup est clef ?
+--
+h6 permet Bh7 apres h5.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 f1d3 b8c6 c2c3 g8f6 c1f4|c8g4|s
+Variante d'echange. Sortez le fou c8.
+--
+Bg4 sort le fou avant e6. Attention : Bf5 perd une piece ici.
+@quiz startpos e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4g5 h7h6 g5f7|e8f7|s
+Gambit Alien. Les blancs donnent un cavalier en f7.
+--
+Kxf7 prend la piece. Gardez le sang-froid.
+@quiz startpos e2e4 c7c6 b1c3 d7d5 g1f3|c8g4|s
+Deux cavaliers. Sortez le fou c8.
+--
+Bg4 sort le fou avant e6.
+
+@level Sicilienne : lignes ouvertes
+
+@lesson Plan general de la Sicilienne
+@page
+La Sicilienne ouverte : 1.e4 c5 2.Nf3 et 3.d4. Les blancs echangent leur pion d contre le pion c noir, puis reprennent avec le cavalier.
+
+Les noirs gardent une colonne c ouverte et un pion central de moins pour les blancs. Les blancs ont plus de place au centre.
+
+Le coup des noirs au 2e et au 5e coup decide de la ligne :
+2...d6 : Najdorf, Dragon, Scheveningen, Richter-Rauzer.
+2...Nc6 : Sveshnikov, classique.
+2...e6 : Taimanov, Kan, Scheveningen.
+
+Regle : dans toutes ces lignes, les blancs attaquent souvent le roi. Les noirs jouent a l'aile dame avec b5 et la colonne c.
+
+@lesson Najdorf : attaque 6.Bg5
+@page
+La Najdorf : 5...a6. Le pion a6 empeche Nb5 et prepare b5 et e5.
+
+Apres 6.Bg5 e6 7.f4 Be7 8.Qf3 Qc7 9.O-O-O Nbd7, les deux camps attaquent. Les blancs visent le roi noir avec g4, g5 et f5. Les noirs jouent b5, Bb7 et la colonne c.
+
+Cette ligne est tres tendue. Il faut connaitre les coups, car une erreur perd vite.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+d7d6|Le pion garde e5.
+d2d4|Les blancs ouvrent le centre.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+g8f6|Le cavalier attaque e4.
+b1c3|Le cavalier defend e4.
+a7a6|La Najdorf.
+c1g5|Le fou cloue le cavalier.
+e7e6|Les noirs ouvrent le fou f8.
+f2f4|Les blancs prennent de l'espace.
+f8e7|Le fou se developpe.
+d1f3|La dame prepare le grand roque.
+d8c7|La dame protege e6 et prepare b5.
+e1c1|Roques opposes : la course commence.
+b8d7|Le cavalier se developpe.
+@quiz startpos e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5|e7e6 e7e5 b8d7|s
+Najdorf, attaque 6.Bg5. Choisissez un coup noir principal.
+--
+e6 prepare Be7 et Qc7. e5 est aussi joue. Nbd7 est un autre choix. Dans tous les cas, les noirs gardent le centre.
+
+@lesson Le Dragon
+@page
+Le Dragon : 5...g6. Le fou noir va en g7 et vise la grande diagonale. Le roi noir se met a l'abri en g8.
+
+Dans la ligne classique 6.Be2 Bg7 7.Be3 Nc6 8.O-O O-O 9.Nb3 Be6 10.f4 Qc8, les noirs sont solides. La Yougoslave (6.Be3 et Qd2) est plus tranchante, comme au niveau 9.
+
+Plan des noirs : Bg7, le roque, Rc8, Nc4 ou une attaque a l'aile dame avec la colonne c. Plan des blancs : f4, g4, h4 contre le roi.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+d7d6|Le pion garde e5.
+d2d4|Les blancs ouvrent le centre.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+g8f6|Le cavalier attaque e4.
+b1c3|Le cavalier defend e4.
+g7g6|Le Dragon : le fou ira en g7.
+f1e2|Variante classique.
+f8g7|Le fou prend la grande diagonale.
+c1e3|Le fou se place.
+b8c6|Le cavalier attaque d4.
+e1g1|Les blancs roquent.
+e8g8|Les noirs roquent.
+d4b3|Le cavalier se retire.
+c8e6|Le fou se developpe et vise c4.
+f2f4|Les blancs prennent de l'espace.
+d8c8|La dame prepare Bg4 et Qa6 selon la position.
+@quiz startpos e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 f1e2|f8g7|s
+Dragon classique. Quel coup developpe le fou noir ?
+--
+Bg7 prend la grande diagonale a1-h8. Le fou vise d4 et b2.
+
+@lesson Scheveningen
+@page
+La Scheveningen : 2...e6 puis 5...d6. Les noirs gardent une structure compacte : pions d6 et e6, fou en e7, roque. Ils attendent et frappent plus tard avec d5 ou b5.
+
+Plan des blancs : f4, Be3, Qe1, une attaque a l'aile roi. Plan des noirs : a6, Qc7, Nc6 et b5.
+
+La Scheveningen est solide, mais les blancs ont de l'espace. Il faut jouer avec soin.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+e7e6|Les noirs ouvrent le fou f8.
+d2d4|Les blancs ouvrent le centre.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+g8f6|Le cavalier attaque e4.
+b1c3|Le cavalier defend e4.
+d7d6|La Scheveningen.
+f1e2|Le fou se prepare au roque.
+a7a6|Le pion prepare b5.
+e1g1|Les blancs roquent.
+d8c7|La dame soutient e5 et b5.
+f2f4|Les blancs prennent de l'espace.
+b8c6|Le cavalier attaque d4.
+c1e3|Le fou protege d4.
+f8e7|Les noirs se preparent au roque.
+@quiz startpos e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 d7d6 f1e2 a7a6 e1g1|d8c7 f8e7|s
+Scheveningen. Quel coup noir est typique ?
+--
+Qc7 prepare b5 et soutient e5. Be7 prepare le roque. Les deux coups font partie du plan.
+
+@lesson Richter-Rauzer
+@page
+La Richter-Rauzer : 2...d6 puis 5...Nc6 6.Bg5. Les blancs clouent le cavalier f6 avant de decider ou roquer.
+
+Apres 6...e6 7.Qd2 Be7 8.O-O-O O-O 9.f4, les roques sont opposes. Les blancs attaquent avec g4 et h4. Les noirs echangent un cavalier : 9...Nxd4 10.Qxd4 Qa5.
+
+Plan des noirs : echanger les cavaliers pour reduire l'attaque, puis jouer a l'aile dame. Plan des blancs : f4, g4, Bxf6 et h4.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+d7d6|Le pion garde e5.
+d2d4|Les blancs ouvrent le centre.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+g8f6|Le cavalier attaque e4.
+b1c3|Le cavalier defend e4.
+b8c6|Le cavalier presse d4.
+c1g5|La Richter-Rauzer : le fou cloue f6.
+e7e6|Les noirs ouvrent le fou f8.
+d1d2|La dame prepare le grand roque.
+f8e7|Le fou se developpe.
+e1c1|Grand roque. La course commence.
+e8g8|Les noirs roquent.
+f2f4|Les blancs avancent pour attaquer.
+c6d4|Les noirs echangent un cavalier.
+d2d4|La dame reprend.
+d8a5|La dame attaque g5 et prepare Bd7 et Rac8.
+@quiz startpos e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 c1g5 e7e6 d1d2 f8e7 e1c1 e8g8 f2f4|c6d4|s
+Richter-Rauzer. Quel echange reduit l'attaque blanche ?
+--
+Nxd4 echange le cavalier d4 qui soutient l'attaque. Apres Qxd4, Qa5 attaque g5 et prepare la contre-attaque.
+
+@lesson Sveshnikov
+@page
+La Sveshnikov : 2...Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5. Les noirs poussent e5 tout de suite et acceptent un pion d6 arriere.
+
+Apres 6.Ndb5 d6 7.Bg5 a6 8.Na3 b5 9.Bxf6 gxf6 10.Nd5 f5, les noirs ont des pions doubles mais la paire de fous et le controle de d5. Les blancs ont l'avant-poste d5, mais les noirs l'echangent.
+
+Idee de strategie : accepter un trou en d5 contre l'activite des pieces. Regle : le fou noir en e6 est un bon defenseur.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+b8c6|Le cavalier attaque d4.
+d2d4|Les blancs ouvrent le centre.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+g8f6|Le cavalier attaque e4.
+b1c3|Le cavalier defend e4.
+e7e5|La Sveshnikov : on chasse le cavalier d4.
+d4b5|Le cavalier va en b5 et menace d6.
+d7d6|Le pion protege e5 et empeche Nd6.
+c1g5|Le fou cloue le cavalier f6.
+a7a6|Le pion attaque le cavalier b5.
+b5a3|Le cavalier se retire.
+b7b5|Les noirs gagnent de l'espace.
+g5f6|Le fou echange.
+g7f6|Les noirs ont des pions doubles et la paire de fous.
+c3d5|Le cavalier prend l'avant-poste d5.
+f6f5|Le pion f5 attaque e4 et prepare Bg7.
+@quiz startpos e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6|c1g5|s
+Sveshnikov. Quel coup developpe le fou c1 avec une menace ?
+--
+Bg5 cloue le cavalier f6 et prepare Bxf6 pour doubler les pions noirs. C'est le coup principal.
+
+@lesson Taimanov
+@page
+La Taimanov : 2...e6 puis 4...Nc6. Les noirs jouent de facon souple : Nc6, Qc7, a6, Nf6. Ils gardent plusieurs plans.
+
+Apres 5.Nc3 Qc7 6.Be3 a6 7.Be2 Nf6 8.O-O Be7 9.f4 d6, la position est riche. Les noirs preparent le roque et b5.
+
+Avantage de la Taimanov : tres flexible. Les noirs peuvent choisir entre ...d6 ou ...d5. Inconvenient : il faut connaitre beaucoup de coups.
+@line b
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+e7e6|Les noirs ouvrent le fou f8.
+d2d4|Les blancs ouvrent le centre.
+c5d4|Les noirs echangent.
+f3d4|Le cavalier reprend.
+b8c6|La Taimanov.
+b1c3|Le cavalier se developpe.
+d8c7|La dame prepare a6, b5 et Nf6.
+c1e3|Le fou se place.
+a7a6|Le pion prepare b5.
+f1e2|Le fou se prepare au roque.
+g8f6|Le cavalier attaque e4.
+e1g1|Les blancs roquent.
+f8e7|Le fou se developpe.
+f2f4|Les blancs prennent de l'espace.
+d7d6|Le pion protege e5 et le centre.
+@quiz startpos e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3|d8c7|s
+Taimanov. Quel coup noir est typique ?
+--
+Qc7 prepare a6, Nf6 et b5. La dame est sure en c7 : elle surveille d6 et c4.
+
+@lesson Examen Sicilienne ouverte
+@quiz startpos e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5|e7e6 e7e5 b8d7|s
+Najdorf, attaque 6.Bg5. Choisissez un coup noir.
+--
+e6, e5 et Nbd7 sont les trois coups principaux.
+@quiz startpos e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6 f1e2|f8g7|s
+Dragon classique. Developpez le fou.
+--
+Bg7 prend la grande diagonale.
+@quiz startpos e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 g8f6 b1c3 d7d6 f1e2 a7a6 e1g1|d8c7 f8e7|s
+Scheveningen. Choisissez un coup noir typique.
+--
+Qc7 ou Be7 : les deux sont courants.
+@quiz startpos e2e4 c7c5 g1f3 b8c6 d2d4 c5d4 f3d4 g8f6 b1c3 e7e5 d4b5 d7d6|c1g5|s
+Sveshnikov. Quel est le coup principal ?
+--
+Bg5 cloue le cavalier f6.
+@quiz startpos e2e4 c7c5 g1f3 e7e6 d2d4 c5d4 f3d4 b8c6 b1c3|d8c7|s
+Taimanov. Quel est le coup typique ?
+--
+Qc7 : une dame souple et sure.
+
+@level Sicilienne : anti-siciliennes
+
+@lesson Pourquoi une anti-Sicilienne ?
+@page
+Un joueur blanc peut eviter la Sicilienne ouverte et la theorie lourde. Il choisit une anti-Sicilienne : un deuxieme coup different de 2.Nf3 et 3.d4.
+
+Les principales : 2.c3 (Alapin), 2.Nc3 avec f4 (Grand Prix), 2.Nc3 avec g3 (fermee), 2.d4 cxd4 3.c3 (gambit Smith-Morra) et 2.Nf3 Nc6 3.Bb5 (Rossolimo).
+
+Avantage : moins de theorie. Inconvenient : les noirs ont aussi des pieces actives. Il faut aussi connaitre les plans.
+
+@lesson Alapin 2.c3
+@page
+L'Alapin : 2.c3. Les blancs preparent d4 avec un pion en c3 pour avoir un grand centre.
+
+Apres 2...Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6 6.cxd4 d6 7.Bc4 Nb6 8.Bb3 dxe5 9.Nxe5 Nxe5 10.dxe5 Qxd1+ 11.Kxd1, les dames sont echangees. Le roi blanc perd le roque, mais les blancs ont plus d'espace.
+
+Si les noirs jouent 2...d5, la structure ressemble a la Caro-Kann ou a la francaise.
+@line w
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+c2c3|L'Alapin : on prepare d4.
+g8f6|Les noirs attaquent e4.
+e4e5|Le pion chasse le cavalier.
+f6d5|Le cavalier va au centre.
+d2d4|Les blancs prennent d4.
+c5d4|Les noirs echangent.
+g1f3|Le cavalier attaque d4.
+b8c6|Le cavalier defend d4.
+c3d4|Les blancs reprennent.
+d7d6|Les noirs attaquent e5.
+f1c4|Le fou attaque d5.
+d5b6|Le cavalier recule.
+c4b3|Le fou garde la diagonale.
+d6e5|Les noirs prennent e5.
+f3e5|Le cavalier reprend.
+c6e5|Les noirs echangent.
+d4e5|Les blancs reprennent.
+d8d1|La dame prend la dame.
+e1d1|Les dames sont echangees.
+@quiz startpos e2e4 c7c5 c2c3 g8f6 e4e5 f6d5|d2d4|s
+Alapin. Quel coup prend le centre ?
+--
+d4 prend le centre. Si cxd4, Nf3 prepare cxd4 avec une bonne position.
+
+@lesson Grand Prix 2.Nc3 et f4
+@page
+L'attaque Grand Prix : 2.Nc3 Nc6 3.f4. Les blancs avancent f4 pour attaquer le roi noir, avec Nf3, Bc4 et le roque.
+
+Les noirs jouent g6 et Bg7. Ils preparent e6 et Nge7 pour resister. Les blancs ont un jeu d'attaque simple et des pieges.
+
+Idee : pas de theorie lourde, mais une attaque directe. Faiblesse : le roi blanc perd une protection.
+@line w
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+b1c3|Un cavalier se developpe.
+b8c6|Le cavalier noir presse d4.
+f2f4|L'attaque Grand Prix.
+g7g6|Le fou ira en g7.
+g1f3|Le cavalier se developpe.
+f8g7|Le fou se developpe.
+f1c4|Le fou vise f7.
+e7e6|Les noirs protegent f7 et ouvrent le fou c8.
+e1g1|Les blancs roquent.
+g8e7|Le cavalier se developpe.
+d2d3|Le pion ouvre le fou c1.
+e8g8|Les noirs roquent.
+@quiz startpos e2e4 c7c5 b1c3 b8c6 f2f4 g7g6 g1f3 f8g7|f1c4 f1b5|s
+Grand Prix. Quel fou developpe les blancs ?
+--
+Bc4 vise f7. Bb5 clouerait le cavalier c6. Les deux sont courants.
+
+@lesson Sicilienne fermee
+@page
+La Sicilienne fermee : 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.d3 d6. Les blancs jouent sans d4. Ils gardent le fou g2 sur la grande diagonale.
+
+Plan des blancs : Be3, Qd2, Nge2, le roque, puis f4. On cherche une attaque a l'aile roi avec les pions f, g et h.
+
+Plan des noirs : e6, Nge7, le roque, puis Rb8 et b5. Les noirs jouent a l'aile dame.
+
+La position est tres strategique. Peu de menaces tactiques au debut.
+@line w
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+b1c3|Un cavalier se developpe.
+b8c6|Le cavalier noir presse d4.
+g2g3|Le fou ira en g2.
+g7g6|Les noirs font de meme.
+f1g2|Le fou prend la grande diagonale.
+f8g7|Idem pour les noirs.
+d2d3|Le pion protege e4.
+d7d6|Les noirs protegent e5.
+c1e3|Le fou se place.
+e7e6|Les noirs ouvrent le fou c8.
+d1d2|La dame se place.
+g8e7|Le cavalier se prepare a aller en d4.
+g1e2|Le cavalier se developpe.
+e8g8|Les noirs roquent.
+@quiz startpos e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6|c1e3|s
+Sicilienne fermee. Quel coup developpe le fou c1 ?
+--
+Be3 sort le fou et protege d4. Les blancs prepareront Qd2, Nge2 et f4.
+
+@lesson Gambit Smith-Morra
+@page
+Le gambit Smith-Morra : 1.e4 c5 2.d4 cxd4 3.c3. Les blancs donnent un pion pour avoir un developpement rapide.
+
+Si 3...dxc3 4.Nxc3, les blancs ont un grand avance de developpement : Nf3, Bc4, le roque, Qe2, Rd1. Les noirs ont un pion de plus mais doivent defendre.
+
+Les noirs peuvent aussi refuser avec 3...Nf6 ou 3...d5. Dans ce cas, les blancs jouent un autre plan.
+@line w
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+d2d4|Les blancs offrent un pion.
+c5d4|Les noirs prennent le pion.
+c2c3|Le gambit Smith-Morra.
+d4c3|Les noirs prennent un deuxieme pion.
+b1c3|Le cavalier reprend. Le developpement est rapide.
+b8c6|Le cavalier se developpe.
+g1f3|Le cavalier se developpe.
+d7d6|Le pion protege e5.
+f1c4|Le fou vise f7.
+e7e6|Les noirs protegent f7.
+e1g1|Les blancs roquent.
+g8f6|Le cavalier se developpe.
+d1e2|La dame se place.
+f8e7|Le fou se developpe.
+f1d1|La tour prend la colonne d.
+e6e5|Les noirs prennent le centre.
+@quiz startpos e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 d7d6|f1c4|s
+Smith-Morra. Quel fou developpe les blancs ?
+--
+Bc4 vise f7 et prepare le roque. C'est le plan du gambit : developper vite.
+
+@lesson Rossolimo 3.Bb5
+@page
+La Rossolimo : 1.e4 c5 2.Nf3 Nc6 3.Bb5. Le fou presse le cavalier c6. Si les blancs prennent en c6, les noirs auront des pions doubles.
+
+Apres 3...g6 4.Bxc6 bxc6 5.O-O Bg7 6.Re1 Nh6 7.c3 O-O 8.d4 cxd4 9.cxd4 d5 10.e5 f6, la position est tendue.
+
+Plan des blancs : le centre avec c3 et d4. Plan des noirs : jouer d5 et attaquer le centre.
+@line w
+e2e4|Les blancs prennent le centre.
+c7c5|La Sicilienne.
+g1f3|Le cavalier se developpe.
+b8c6|Le cavalier noir presse d4.
+f1b5|La Rossolimo : le fou presse c6.
+g7g6|Le fou ira en g7.
+b5c6|Les blancs echangent.
+b7c6|Les noirs ont des pions doubles. Ils ont la paire de fous.
+e1g1|Les blancs roquent.
+f8g7|Le fou prend la grande diagonale.
+f1e1|La tour protege e4.
+g8h6|Le cavalier va en f5.
+c2c3|Les blancs preparent d4.
+e8g8|Les noirs roquent.
+d2d4|Les blancs prennent le centre.
+c5d4|Les noirs echangent.
+c3d4|Les blancs reprennent.
+d7d5|Les noirs attaquent e4.
+e4e5|Le pion avance.
+f7f6|Les noirs attaquent le pion e5.
+@quiz startpos e2e4 c7c5 g1f3 b8c6|f1b5|s
+Rossolimo. Quel coup du fou presse le cavalier c6 ?
+--
+Bb5 presse c6, le defenseur de e5 et d4. Si Bxc6, les noirs ont des pions doubles.
+
+@lesson Examen anti-siciliennes
+@quiz startpos e2e4 c7c5 c2c3 g8f6 e4e5 f6d5|d2d4|s
+Alapin. Prenez le centre.
+--
+d4 prend le centre.
+@quiz startpos e2e4 c7c5 b1c3 b8c6 f2f4 g7g6 g1f3 f8g7|f1c4 f1b5|s
+Grand Prix. Developpez le fou.
+--
+Bc4 ou Bb5 : deux coups courants.
+@quiz startpos e2e4 c7c5 b1c3 b8c6 g2g3 g7g6 f1g2 f8g7 d2d3 d7d6|c1e3|s
+Sicilienne fermee. Developpez le fou c1.
+--
+Be3 sort le fou et protege d4.
+@quiz startpos e2e4 c7c5 d2d4 c5d4 c2c3 d4c3 b1c3 b8c6 g1f3 d7d6|f1c4|s
+Smith-Morra. Developpez avec menace.
+--
+Bc4 vise f7.
+@quiz startpos e2e4 c7c5 g1f3 b8c6|f1b5|s
+Rossolimo. Presser le cavalier c6.
+--
+Bb5 presse c6.
+
+@level Systeme de Londres complet
+
+@lesson Le montage de Londres
+@page
+Le systeme de Londres : 1.d4 et 2.Bf4, avec e3, Nf3, c3, Bd3 et Nbd2. Les blancs jouent presque les memes coups contre toutes les defenses.
+
+Le point cle : le fou c1 sort AVANT le pion e3. Sinon, le fou reste enferme derriere ses pions.
+
+Le montage ideal : pions d4, e3, c3. Fous f4 et d3. Cavaliers f3 et d2. Roque petit.
+
+Avantage : peu de theorie et un jeu solide. Inconvenient : les noirs peuvent egaliser avec precision. Le point faible est le pion b2 apres Qb6 : il faut le garder.
+@quiz startpos d2d4 d7d5|c1f4|s
+Systeme de Londres. Quel coup place le fou avant e3 ?
+--
+Bf4 sort le fou hors de la chaine de pions e3-d4. Si e3 etait joue d'abord, le fou c1 serait enferme.
+
+@lesson Londres contre ...c5
+@page
+Contre le coup ...c5, les noirs attaquent d4 avec un pion de l'aile. Les blancs gardent d4 avec c3 et Nbd2.
+
+Apres 1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3 Nf6 5.Nbd2 e6 6.Ngf3 Bd6 7.Bg3 O-O 8.Bd3, la position est solide. Les blancs echangent le fou noir avec Bg3 s'il le faut.
+
+Si les noirs jouent cxd4, les blancs reprennent avec exd4 ou cxd4 selon la position. Le but : garder le centre.
+@line w
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+c1f4|Le fou sort avant e3.
+c7c5|Les noirs attaquent d4.
+e2e3|Le pion protege d4 et ouvre le fou f1.
+b8c6|Le cavalier presse d4.
+c2c3|Le pion protege d4.
+g8f6|Le cavalier se developpe.
+b1d2|Le cavalier protege d4 sans bloquer c3.
+e7e6|Les noirs ferment le centre.
+g1f3|Le cavalier se developpe.
+f8d6|Le fou noir attaque le fou blanc.
+f4g3|Le fou echange sans perdre de temps.
+e8g8|Les noirs roquent.
+f1d3|Le fou se place sur la diagonale b1-h7.
+d8e7|La dame se prepare a jouer e5.
+@quiz startpos d2d4 d7d5 c1f4 c7c5 e2e3 b8c6 c2c3 g8f6|b1d2|s
+Londres contre c5. Quel cavalier se developpe ?
+--
+Nbd2 garde d4 et laisse le pion c3 en place. Ensuite, Ngf3 et Bd3.
+
+@lesson Londres contre l'Est-indienne
+@page
+Si les noirs jouent ...Nf6 et ...g6, ils preparent Bg7. Les blancs jouent Bf4, e3, h3 (pour proteger le fou) et Nbd2.
+
+Apres 1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.h3 d6 6.Be2 Nbd7 7.O-O, la position est tres sure. Le pion h3 empeche Ng4 qui attaque Bf4 ou e3.
+
+Regle : contre un fianchetto, gardez le centre avec d4 et e3. Evitez c4 trop tot.
+@line w
+d2d4|Les blancs prennent le centre.
+g8f6|Les noirs attendent.
+g1f3|Le cavalier se developpe.
+g7g6|Le fou ira en g7.
+c1f4|Le fou sort avant e3.
+f8g7|Le fou prend la grande diagonale.
+e2e3|Le pion ouvre le fou f1.
+e8g8|Les noirs roquent.
+h2h3|Le pion empeche Bg4 et Ng4.
+d7d6|Les noirs protegent e5.
+f1e2|Le fou se prepare au roque.
+b8d7|Le cavalier se developpe.
+e1g1|Les blancs roquent.
+@quiz startpos d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 e8g8|h2h3|s
+Londres contre l'Est-indienne. Quel coup de pion est typique ?
+--
+h3 empeche Ng4, Bg4 et prepare Be2. C'est un coup utile et sans risque.
+
+@lesson Londres contre ...Bf5
+@page
+Quand les noirs repondent ...Bf5, les deux camps ont le meme montage. C'est le London miroir.
+
+Apres 1.d4 d5 2.Bf4 Bf5 3.e3 e6 4.Bd3 Bxd3 5.Qxd3 Bd6 6.Bxd6 Qxd6 7.Nf3 Nf6 8.Nbd2 O-O, les blancs ont un petit avantage : ils jouent en premier.
+
+Idee : echanger les fous quand c'est utile. Attention a l'ordre : Bd3 doit venir avant Nbd2. Sinon le cavalier d2 bloque la dame, qui ne peut plus reprendre en d3.
+@line w
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+c1f4|Le fou sort avant e3.
+c8f5|Les noirs font de meme.
+e2e3|Le pion ouvre le fou f1.
+e7e6|Les noirs ouvrent le fou f8.
+f1d3|Le fou propose l'echange. La dame peut reprendre.
+f5d3|Les noirs echangent.
+d1d3|La dame reprend.
+f8d6|Les noirs echangent aussi.
+f4d6|Les blancs prennent le fou.
+d8d6|La dame reprend.
+g1f3|Le cavalier se developpe.
+g8f6|Les noirs developpent.
+b1d2|Maintenant le cavalier peut aller en d2.
+e8g8|Les noirs roquent.
+@quiz startpos d2d4 d7d5 c1f4 c8f5 e2e3 e7e6|f1d3|s
+London miroir. Quel coup propose l'echange des fous ?
+--
+Bd3 propose l'echange. La dame reprend en d3, car la colonne d est libre. Avec le cavalier en d2, la dame ne pourrait pas reprendre.
+
+@lesson Plans typiques de Londres
+@page
+Dans une position de Londres, trois plans reviennent.
+
+Plan 1 : Ne5. Un cavalier en e5 attaque f7 et c6. Les noirs doivent l'echanger.
+
+Plan 2 : l'attaque a l'aile roi. Bd3, Qf3 ou Qe2, h4 et g4 contre un roque noir. Le fou d3 vise h7.
+
+Plan 3 : la poussee c4. Quand les noirs ne sont pas prets, c4 ouvre le centre. Les blancs ont alors plus de place.
+
+Erreur frequente : trop de coups de pions (h3, g4) avant de developper. Developpez d'abord.
+
+@lesson Examen Londres
+@quiz startpos d2d4 d7d5|c1f4|s
+Londres. Sortez le fou avant e3.
+--
+Bf4 : le fou sort avant le pion e3.
+@quiz startpos d2d4 d7d5 c1f4 c7c5 e2e3 b8c6 c2c3 g8f6|b1d2|s
+Londres contre c5. Developpez le cavalier.
+--
+Nbd2 garde d4 et c3.
+@quiz startpos d2d4 g8f6 g1f3 g7g6 c1f4 f8g7 e2e3 e8g8|h2h3|s
+Londres contre l'Est-indienne. Jouez un coup utile.
+--
+h3 empeche Ng4.
+@quiz startpos d2d4 d7d5 c1f4 c8f5 e2e3 e7e6|f1d3|s
+London miroir. Proposez l'echange des fous.
+--
+Bd3 : la dame reprend en d3.
+
+@level Defense francaise : variantes
+
+@lesson Plan general de la francaise
+@page
+La francaise : 1.e4 e6 2.d4 d5. Les noirs preparent la chaine e6-d5. Les blancs choisissent entre plusieurs plans au 3e coup.
+
+3.Nc3 : classique, McCutcheon ou Winawer. 3.Nd2 : Tarrasch. 3.e5 : avance. 3.exd5 : echange. 3.Nc3 dxe4 : Rubinstein. Plus un plan sans d4 : l'attaque indienne du roi.
+
+Idee commune des noirs : attaquer la base de la chaine blanche avec c5, et sortir le fou c8 plus tard.
+
+@lesson Francaise : avance
+@page
+3.e5 : les blancs prennent de l'espace. Le pion e5 gene le cavalier g8 et le fou c8.
+
+Les noirs jouent 3...c5 4.c3 Nc6 5.Nf3 Qb6 6.a3 c4. Le pion c4 prend de l'espace a l'aile dame et fixe le pion b2. Apres 7.Nbd2 Na5 8.Be2 Bd7, les noirs jouent f6 ou b5.
+
+Plan des noirs : attaquer d4, jouer c4, puis f6 pour casser la chaine. Plan des blancs : b3 pour reouvrir, ou h4 et g4.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4e5|La variante d'avance.
+c7c5|Les noirs attaquent la base de la chaine.
+c2c3|Les blancs protegent d4.
+b8c6|Le cavalier presse d4.
+g1f3|Le cavalier se developpe.
+d8b6|La dame presse d4 et b2.
+a2a3|Le pion garde b4 et prepare b4.
+c5c4|Les noirs gagnent de l'espace.
+b1d2|Le cavalier se developpe.
+c6a5|Le cavalier vise b3.
+f1e2|Le fou se developpe.
+c8d7|Le fou sort enfin.
+e1g1|Les blancs roquent.
+g8e7|Le cavalier va en f5 ou c6.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6 a2a3|c5c4|s
+Variante d'avance. Comment les noirs gagnent-ils de l'espace ?
+--
+c4 prend de l'espace et fixe b2. Les blancs jouent b3 pour casser, mais les noirs ont gagne du temps.
+
+@lesson Francaise : McCutcheon
+@page
+La McCutcheon : 3.Nc3 Nf6 4.Bg5 Bb4. Les noirs clouent le cavalier c3 et contre-attaquent le fou g5.
+
+Apres 5.e5 h6 6.Bd2 Bxc3 7.bxc3 Ne4 8.Qg4 g6 9.Bd3 Nxd2 10.Kxd2 c5, la position est tendue. Les blancs ont la paire de fous mais un roi expose. Les noirs ont des pions solides.
+
+La ligne est tranchante. Les deux camps ont des chances.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1c3|Le cavalier defend e4.
+g8f6|Le cavalier attaque e4.
+c1g5|Le fou cloue le cavalier f6.
+f8b4|La McCutcheon : on cloue le cavalier c3.
+e4e5|Le pion attaque le cavalier f6.
+h7h6|Le pion attaque le fou g5.
+g5d2|Le fou se retire.
+b4c3|Les noirs echangent le fou.
+b2c3|Les blancs ont des pions doubles.
+f6e4|Le cavalier prend e4 et attaque d2.
+d1g4|La dame attaque g7.
+g7g6|Les noirs defendent g7.
+f1d3|Le fou attaque e4.
+e4d2|Les noirs echangent.
+e1d2|Le roi reprend.
+c7c5|Les noirs attaquent le centre.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4 e4e5|h7h6|s
+McCutcheon. Le pion e5 attaque f6. Quel coup noir est principal ?
+--
+h6 attaque le fou g5. Apres Bd2 Bxc3 bxc3 Ne4, les noirs ont une bonne position.
+
+@lesson Francaise : Winawer
+@page
+La Winawer : 3.Nc3 Bb4. Les noirs clouent le cavalier c3 pour attaquer le centre blanc. C'est la ligne la plus tranchante de la francaise.
+
+Apres 4.e5 c5 5.a3 Bxc3+ 6.bxc3 Ne7 7.Qg4, les blancs ont la paire de fous et une attaque sur g7. Les noirs ont des pions doubles pour les blancs et une cible : c3.
+
+Apres 7...Qc7 8.Qxg7 Rg8 9.Qxh7 cxd4 10.Ne2 Nbc6 11.f4 Bd7, la position est tres complexe. Chaque camp a des pions faibles.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1c3|Le cavalier defend e4.
+f8b4|La Winawer : on cloue le cavalier.
+e4e5|Les blancs prennent de l'espace.
+c7c5|Les noirs attaquent d4.
+a2a3|Le pion demande au fou de choisir.
+b4c3|Les noirs doublent les pions blancs.
+b2c3|Les blancs reprennent.
+g8e7|Le cavalier se developpe. Il evite le clouage.
+d1g4|La dame attaque g7.
+d8c7|La dame defend e5 et vise c3.
+g4g7|Les blancs prennent un pion.
+h8g8|La tour attaque la dame.
+g7h7|La dame prend h7.
+c5d4|Les noirs attaquent c3 et ouvrent la colonne c.
+g1e2|Le cavalier attaque d4.
+b8c6|Le cavalier se developpe.
+f2f4|Les blancs defendent e5.
+c8d7|Le fou sort enfin. Position tres complexe.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7|d1g4|s
+Winawer. Quel coup de dame attaque g7 ?
+--
+Qg4 attaque g7 et vise e6. Les noirs doivent decider : defendre ou contre-attaquer.
+
+@lesson Francaise : Tarrasch
+@page
+La Tarrasch : 3.Nd2. Le cavalier ne bloque pas le fou c1 et reste en surete si les noirs jouent ...Bb4.
+
+3...Nf6 : la Tarrasch fermee. 4.e5 Nfd7 5.Bd3 c5 6.c3 Nc6 7.Ne2 cxd4 8.cxd4 f6. Les noirs cassent la chaine.
+
+3...c5 : la Tarrasch ouverte. 4.exd5 exd5 5.Ngf3 Nc6 6.Bb5 Bd6 7.dxc5 Bxc5 8.O-O Nge7. Les noirs ont un pion isole en d5, mais des pieces actives.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1d2|La Tarrasch : le cavalier ne bloque pas c1.
+g8f6|Les noirs attaquent e4.
+e4e5|Le pion chasse le cavalier.
+f6d7|Le cavalier se retire.
+f1d3|Le fou garde e4 et vise h7.
+c7c5|Les noirs attaquent la base de la chaine.
+c2c3|Le pion protege d4.
+b8c6|Le cavalier attaque d4.
+g1e2|Le cavalier se developpe sans bloquer c3.
+c5d4|Les noirs echangent.
+c3d4|Les blancs reprennent.
+f7f6|Les noirs cassent la chaine de pions.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1d2|La Tarrasch.
+c7c5|La Tarrasch ouverte.
+e4d5|Les blancs echangent.
+e6d5|Les noirs reprennent. Ils ont un pion isole.
+g1f3|Le cavalier se developpe.
+b8c6|Le cavalier presse d4.
+f1b5|Le fou presse c6.
+f8d6|Le fou se developpe.
+d4c5|Les blancs echangent.
+d6c5|Le fou reprend. Les noirs ont des pieces actives.
+e1g1|Les blancs roquent.
+g8e7|Le cavalier se developpe.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7 f1d3 c7c5 c2c3 b8c6|g1e2|s
+Tarrasch fermee. Quel cavalier se developpe ?
+--
+Ne2 laisse la case f3 libre pour le pion f4 et protege d4. Les noirs jouent cxd4 puis f6.
+
+@lesson Francaise : echange et KIA
+@page
+L'echange : 3.exd5 exd5. La structure est symetrique. Les blancs ont un tout petit avantage. Ils jouent Bd3, Nc3 et Nge2.
+
+L'attaque indienne du roi : 1.e4 e6 2.d3 d5 3.Nd2 Nf6 4.Ngf3 c5 5.g3 Nc6 6.Bg2 Be7 7.O-O O-O 8.Re1. Les blancs evitent d4 et jouent un montage solide.
+
+Les noirs jouent ...c5 et ...Nc6 pour frapper le centre. Ils ont un jeu libre et egal.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+e4d5|L'echange.
+e6d5|Structure symetrique.
+f1d3|Le fou se developpe.
+b8c6|Le cavalier presse d4.
+c2c3|Le pion protege d4.
+f8d6|Le fou se developpe.
+g1e2|Le cavalier se developpe sans bloquer c3.
+g8e7|Les noirs font de meme.
+e1g1|Les blancs roquent.
+e8g8|Les noirs roquent. Egalite.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d3|L'attaque indienne du roi : on evite d4.
+d7d5|Les noirs prennent le centre.
+b1d2|Le cavalier se developpe.
+g8f6|Les noirs developpent.
+g1f3|Le cavalier se developpe.
+c7c5|Les noirs frappent le centre.
+g2g3|Le fou ira en g2.
+b8c6|Le cavalier se developpe.
+f1g2|Le fou prend la grande diagonale.
+f8e7|Les noirs se preparent au roque.
+e1g1|Les blancs roquent.
+e8g8|Les noirs roquent.
+f1e1|La tour prend la colonne e.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 f1d3 b8c6 c2c3 f8d6|g1e2|s
+Variante d'echange. Developpez le cavalier g1.
+--
+Ne2 laisse la diagonale c1-h6 libre pour Bg5 plus tard. Les deux camps ont un jeu egal.
+
+@lesson Francaise : Rubinstein
+@page
+La Rubinstein : 3.Nc3 dxe4 ou 3.Nd2 dxe4. Les noirs prennent le pion e4 et liberent leur jeu.
+
+Apres 4.Nxe4 Nd7 5.Nf3 Ngf6 6.Nxf6+ Nxf6 7.Bd3 c5 8.dxc5 Bxc5 9.Qe2 O-O 10.Bg5, la position est solide. Les noirs ont un jeu facile.
+
+Cette ligne est tres sure. Les blancs ont un peu plus d'espace. Les noirs ont une structure saine.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e6|La francaise.
+d2d4|Les blancs prennent d4.
+d7d5|Les noirs attaquent e4.
+b1c3|Le cavalier defend e4.
+d5e4|La Rubinstein : on prend le pion.
+c3e4|Le cavalier reprend.
+b8d7|Le cavalier se developpe.
+g1f3|Le cavalier se developpe.
+g8f6|Le cavalier se developpe.
+e4f6|Les blancs echangent.
+d7f6|Les noirs reprennent.
+f1d3|Le fou se developpe.
+c7c5|Les noirs attaquent d4.
+d4c5|Les blancs echangent.
+f8c5|Le fou reprend.
+d1e2|La dame se place.
+e8g8|Les noirs roquent.
+c1g5|Le fou cloue le cavalier f6.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 g1f3 g8f6 e4f6 d7f6 f1d3|c7c5|s
+Rubinstein. Quel coup de pion libere le jeu noir ?
+--
+c5 attaque d4 et ouvre le fou c8. C'est le plan central des noirs.
+
+@lesson Examen francaise
+@quiz startpos e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3 d8b6 a2a3|c5c4|s
+Variante d'avance. Gagnez de l'espace.
+--
+c4 prend de l'espace.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1c3 g8f6 c1g5 f8b4 e4e5|h7h6|s
+McCutcheon. Quel coup noir ?
+--
+h6 attaque le fou g5.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1c3 f8b4 e4e5 c7c5 a2a3 b4c3 b2c3 g8e7|d1g4|s
+Winawer. Attaquez g7.
+--
+Qg4 attaque g7.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1d2 g8f6 e4e5 f6d7 f1d3 c7c5 c2c3 b8c6|g1e2|s
+Tarrasch. Developpez le cavalier.
+--
+Ne2 protege d4.
+@quiz startpos e2e4 e7e6 d2d4 d7d5 b1c3 d5e4 c3e4 b8d7 g1f3 g8f6 e4f6 d7f6 f1d3|c7c5|s
+Rubinstein. Attaquez d4.
+--
+c5 libere le jeu noir.
+
+@level Gambits : ouvertures e4
+
+@lesson Qu'est-ce qu'un gambit ?
+@page
+Un gambit est un sacrifice de pion dans l'ouverture. On donne du materiel pour gagner autre chose : du temps (developpement), de l'espace (centre) ou une attaque.
+
+Le joueur du gambit doit :
+1. Developper tres vite.
+2. Garder l'initiative : chaque coup doit faire une menace.
+3. Ne pas echanger les dames si le but est l'attaque.
+
+Le joueur qui accepte le gambit doit :
+1. Rendre le pion au bon moment pour sortir de l'attaque.
+2. Developper ses pieces et roquer.
+3. Ne pas etre trop gourmand : un second pion pris coute souvent la partie.
+
+Regle : une piece de plus vaut plus qu'un pion. Un gambit n'est pas une erreur : il offre un pion contre du temps. Mais sans bon jeu, on perd le pion pour rien.
+
+@lesson Le gambit Evans
+@page
+Le gambit Evans : 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4. Les blancs offrent le pion b pour gagner du temps. Apres 4...Bxb4 5.c3, le fou noir doit reculer, puis d4 prend un grand centre.
+
+Ligne principale : 5...Ba5 6.d4 exd4 7.O-O d6 8.cxd4 Bb6 9.Nc3 Na5 10.Bg5 f6. Les noirs ont un pion de plus mais les blancs ont un grand centre et plus de pieces actives.
+
+Si les noirs refusent avec 4...Bb6, les blancs jouent 5.a4 a6 6.Nc3 Nf6 7.Nd5. Le fou b6 est alors attaque par a5 si les noirs n'y prennent garde.
+
+Plan des blancs : d4, le roque, Re1 et une attaque sur f7. Plan des noirs : rendre le pion au bon moment (d5), echanger des pieces et garder la structure.
+@line w
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+g1f3|Le cavalier attaque e5.
+b8c6|Le cavalier defend e5.
+f1c4|Le fou vise f7.
+f8c5|Le fou noir developpe.
+b2b4|Le gambit Evans : un pion pour du temps.
+c5b4|Les noirs prennent le pion.
+c2c3|Le pion attaque le fou. Il faut reculer.
+b4a5|Le fou garde la diagonale a5-e1.
+d2d4|Les blancs prennent le centre.
+e5d4|Les noirs prennent le pion.
+e1g1|Les blancs roquent. Ils sont en avance de developpement.
+d7d6|Les noirs protegent leur centre.
+c3d4|Les blancs reprennent. Le centre est solide.
+a5b6|Le fou se retire en lieu sur.
+b1c3|Le cavalier se developpe.
+c6a5|Le cavalier chasse le fou c4.
+c1g5|Le fou cloue le cavalier f6 en vue de f7.
+f7f6|Les noirs chassent le fou. Position tendue.
+@line w
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+g1f3|Le cavalier attaque e5.
+b8c6|Le cavalier defend e5.
+f1c4|Le fou vise f7.
+f8c5|Le fou noir developpe.
+b2b4|Le gambit Evans.
+c5b6|Les noirs refusent le gambit. Le fou reste actif.
+a2a4|Le pion menace a5 pour attraper le fou.
+a7a6|Les noirs gardent b5 et se preparent.
+b1c3|Le cavalier se developpe.
+g8f6|Les noirs developpent.
+c3d5|Le cavalier echange pour liberer les blancs.
+f6d5|Les noirs prennent.
+e4d5|Le pion attaque le cavalier c6.
+c6e7|Le cavalier se retire.
+@quiz startpos e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5|d2d4|s
+Gambit Evans. Le fou noir a recule. Quel coup prend le centre ?
+--
+d4 prend le centre et ouvre les lignes. Les blancs jouent avec un pion de moins, mais le developpement compense.
+@quiz startpos e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b6|a2a4|s
+Evans refuse. Quel coup menace le fou b6 ?
+--
+a4 menace a5. Le fou b6 doit trouver une retraite. Les blancs prennent de l'espace.
+
+@lesson Gambit du roi
+@page
+Le gambit du roi : 1.e4 e5 2.f4. Les blancs offrent le pion f pour ouvrir la colonne f et attaquer. C'etait le coup favori de Morphy et de Spassky.
+
+Si 2...exf4 3.Nf3 g5 4.h4 g4 5.Ne5 Nf6 6.Bc4 d5 7.exd5 Bd6 8.d4 Nh5, c'est la variante Kieseritzky. Les deux camps ont des chances.
+
+Le contre-gambit Falkbeer : 2...d5. Les noirs attaquent le centre au lieu de prendre le pion. Apres 3.exd5 e4 4.d3 Nf6 5.dxe4 Nxe4 6.Nf3 Bc5 7.Qe2 Bf5, les noirs ont une attaque rapide.
+
+Plan des blancs : developper vite, jouer d4 et attaquer sur la colonne f. Plan des noirs : garder le pion si possible, ou rendre le pion et frapper le centre.
+@line w
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+f2f4|Le gambit du roi : on ouvre la colonne f.
+e5f4|Les noirs prennent le pion.
+g1f3|Le cavalier se developpe et protege f4.
+g7g5|Les noirs gardent le pion f4.
+h2h4|Le pion attaque g5.
+g5g4|Les noirs attaquent le cavalier f3.
+f3e5|Le cavalier se place au centre. C'est la Kieseritzky.
+g8f6|Le cavalier se developpe.
+f1c4|Le fou vise f7.
+d7d5|Les noirs frappent le centre.
+e4d5|Les blancs prennent le pion.
+f8d6|Le fou se developpe.
+d2d4|Les blancs prennent le centre.
+f6h5|Le cavalier se prepare a prendre le cavalier ou le pion.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+f2f4|Le gambit du roi.
+d7d5|Le contre-gambit Falkbeer : on frappe le centre.
+e4d5|Les blancs prennent.
+e5e4|Le pion avance et gene le developpement blanc.
+d2d3|Les blancs attaquent le pion e4.
+g8f6|Le cavalier attaque le pion d5 plus tard.
+d3e4|Les blancs prennent e4.
+f6e4|Le cavalier reprend. Les noirs sont actifs.
+g1f3|Les blancs developpent.
+f8c5|Le fou vise g1 et f2.
+d1e2|La dame se place.
+c8f5|Le fou noir developpe.
+@quiz startpos e2e4 e7e5 f2f4 e5f4|g1f3 f1c4|s
+Gambit du roi accepte. Quel coup developpe les blancs ?
+--
+Nf3 protege f4 et developpe. Bc4 vise f7. Les deux coups sont courants.
+@quiz startpos e2e4 e7e5 f2f4 d7d5 e4d5 e5e4|d2d3|s
+Falkbeer. Quel coup attaque le pion e4 ?
+--
+d3 attaque le pion e4 et ouvre le fou c1. Les noirs ont une position active malgre le pion de moins.
+
+@lesson Gambit danois
+@page
+Le gambit danois : 1.e4 e5 2.d4 exd4 3.c3. Les blancs offrent un, puis deux pions pour developper tres vite.
+
+Apres 3...dxc3 4.Bc4 cxb2 5.Bxb2, les blancs ont deux fous qui visent f7 et g7, et un developpement rapide. Mais les noirs ont deux pions de plus.
+
+La bonne reponse des noirs est 5...d5! Le pion d5 rend un pion et ouvre la diagonale du fou c8. Apres 6.Bxd5 Nf6, les noirs sortent sans danger.
+
+Regle pour les noirs : si le gambit est trop dangereux, rendez un pion pour casser l'attaque.
+@line w
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+d2d4|Les blancs ouvrent le centre.
+e5d4|Les noirs prennent le pion.
+c2c3|Le gambit danois : on offre un deuxieme pion.
+d4c3|Les noirs prennent le deuxieme pion.
+f1c4|Le fou vise f7. Les blancs developpent vite.
+c3b2|Les noirs prennent un troisieme pion.
+c1b2|Les blancs ont deux fous qui visent f7 et g7.
+d7d5|La bonne defense : on rend un pion pour casser l'attaque.
+c4d5|Les blancs reprennent.
+g8f6|Les noirs developpent. Ils ont deux pions de plus.
+@quiz startpos e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2|d7d5|s
+Gambit danois. Les noirs ont deux pions de plus. Quelle est la bonne defense ?
+--
+d5 rend un pion pour ouvrir la diagonale du fou c8 et developper vite. Les noirs sortent de l'attaque.
+
+@lesson Gambit viennois
+@page
+Le gambit viennois : 1.e4 e5 2.Nc3 Nf6 3.f4. Les blancs combinent le cavalier en c3 et le pion f4. Si 3...d5 4.fxe5 Nxe4, les noirs prennent un pion et le centre est ouvert.
+
+Apres 5.Nf3 Be7 6.d4 O-O 7.Bd3 f5 8.exf6 Bxf6 9.O-O Nxc3 10.bxc3, les blancs ont un grand centre. Les noirs ont un pion de plus.
+
+Plan des blancs : d4, Bd3 et une attaque sur l'aile roi. Plan des noirs : f5 pour garder e4, puis echanger des pieces.
+@line w
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+b1c3|Le cavalier se developpe.
+g8f6|Le cavalier attaque e4.
+f2f4|Le gambit viennois.
+d7d5|Les noirs frappent le centre.
+f4e5|Les blancs prennent e5.
+f6e4|Le cavalier prend e4.
+g1f3|Le cavalier se developpe.
+f8e7|Le fou se developpe.
+d2d4|Les blancs prennent le centre.
+e8g8|Les noirs roquent.
+f1d3|Le fou vise e4.
+f7f5|Les noirs gardent e4.
+e5f6|Les blancs prennent le pion f6.
+e7f6|Le fou reprend.
+e1g1|Les blancs roquent.
+e4c3|Les noirs echangent.
+b2c3|Les blancs ont un grand centre.
+@quiz startpos e2e4 e7e5 b1c3 g8f6 f2f4|d7d5|s
+Gambit viennois. Quelle est la reponse naturelle ?
+--
+d5 frappe le centre. Apres fxe5 Nxe4, les noirs sont actifs.
+
+@lesson L'attaque du Foie grille
+@page
+L'attaque du Foie grille : 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7. Les blancs offrent un cavalier pour deux pions et l'attaque sur le roi.
+
+Apres 6...Kxf7 7.Qf3+ Ke6 8.Nc3 Ncb4 9.Qe4 c6 10.a3 Na6 11.d4, le roi noir est expose au centre, mais les noirs ont une piece de plus. C'est tres dangereux pour les deux camps.
+
+Avant d'essayer ce coup, il faut connaitre la theorie. Les noirs peuvent eviter le piege avec 5...Na5 (la defense des deux cavaliers) : apres 6.Bb5+ c6 7.dxc6 bxc6 8.Be2 h6 9.Nf3 e4, les noirs ont gagne le pion en echange du temps.
+
+Regle : un sacrifice sans calcul precis perd. Calculez chaque ligne.
+@line w
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+g1f3|Le cavalier attaque e5.
+b8c6|Le cavalier defend e5.
+f1c4|Le fou vise f7.
+g8f6|Les deux cavaliers : les noirs contre-attaquent e4.
+f3g5|Le cavalier attaque f7 une deuxieme fois.
+d7d5|Les noirs frappent le centre et attaquent le fou.
+e4d5|Les blancs prennent le pion.
+f6d5|Le cavalier reprend le pion.
+g5f7|Le Foie grille : sacrifice du cavalier sur f7.
+e8f7|Les noirs prennent le cavalier.
+d1f3|Echec ! La dame attaque d5 et fait sortir le roi.
+f7e6|Le roi se met au centre. Il defend d5.
+b1c3|Le cavalier attaque d5.
+c6b4|Le cavalier noir attaque c2 et d3.
+f3e4|La dame protege et menace d'echanger.
+c7c6|Le pion garde d5.
+a2a3|Le pion chasse le cavalier b4.
+b4a6|Le cavalier se retire.
+d2d4|Les blancs prennent le centre. Le roi noir reste expose.
+@quiz startpos e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5|g5f7|p
+Les blancs veulent l'attaque du Foie grille. Quel est le sacrifice ?
+--
+Nxf7 donne un cavalier pour deux pions et fait sortir le roi noir. C'est un piege : le moteur juge ce coup moins bon que 6.d4, d'environ deux pions. Il marche contre un joueur qui ne connait pas la defense. Si les noirs trouvent les bons coups, ils gardent la piece de plus.
+
+@lesson Gambit letton
+@page
+Le gambit letton : 1.e4 e5 2.Nf3 f5. Les noirs attaquent le centre avec f5 des le deuxieme coup. C'est un gambit tres agressif, mais douteux.
+
+Apres 3.Nxe5 Qf6 4.d4 d6 5.Nc4 fxe4 6.Nc3 Qg6, les noirs ont une position active, mais leur roi est expose. Les blancs ont un pion de plus.
+
+Pour les noirs : jouer avec precision et attaquer vite. Pour les blancs : garder la tete froide et developper.
+@line b
+e2e4|Les blancs prennent le centre.
+e7e5|Les noirs copient.
+g1f3|Le cavalier attaque e5.
+f7f5|Le gambit letton : on attaque e4 tout de suite.
+f3e5|Les blancs prennent e5.
+d8f6|La dame attaque e5 et prepare Qxe4.
+d2d4|Les blancs defendent e5 et prennent le centre.
+d7d6|Les noirs attaquent le cavalier e5.
+e5c4|Le cavalier se retire.
+f5e4|Les noirs prennent e4.
+b1c3|Le cavalier attaque e4.
+f6g6|La dame va en g6 pour proteger e4.
+@quiz startpos e2e4 e7e5 g1f3 f7f5 f3e5|d8f6|s
+Gambit letton. Quel coup noir attaque le cavalier e5 ?
+--
+Qf6 attaque e5 et vise e4. C'est la ligne principale du gambit letton. Elle est douteuse mais piegeuse.
+
+@lesson Examen gambits e4
+@quiz startpos e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 b2b4 c5b4 c2c3 b4a5|d2d4|s
+Evans. Prenez le centre.
+--
+d4 prend le centre et ouvre les lignes.
+@quiz startpos e2e4 e7e5 f2f4 e5f4|g1f3 f1c4|s
+Gambit du roi. Developpez.
+--
+Nf3 ou Bc4 : deux coups courants.
+@quiz startpos e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 f1c4 c3b2 c1b2|d7d5|s
+Gambit danois. Quelle est la bonne reponse noire ?
+--
+d5 rend un pion pour sortir de l'attaque.
+@quiz startpos e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5|g5f7|p
+Foie grille. Quel est le sacrifice ?
+--
+Nxf7 : un cavalier pour deux pions. C'est un piege, pas un coup objectivement meilleur.
+
+@level Gambits : d4 et autres
+
+@lesson Gambit dame accepte
+@page
+Le gambit dame accepte : 1.d4 d5 2.c4 dxc4. Les noirs prennent le pion. Ils ne peuvent pas le garder longtemps. Les blancs reprennent avec e3 et Bxc4.
+
+Ligne principale : 3.Nf3 Nf6 4.e3 e6 5.Bxc4 c5 6.O-O a6 7.Bb3. Les noirs ont rendu le pion et ont une position saine. Les blancs ont le centre et l'espace.
+
+Si les noirs jouent 3...a6 (le gambit dame accepte, ligne Janowski), les blancs jouent 4.e3 Bg4 5.Bxc4 e6 6.h3 Bh5 7.Nc3. Les blancs ont un jeu libre et solide.
+
+Idee : le gambit dame n'est pas un vrai gambit. Les blancs reprennent le pion sans danger. C'est un coup solide.
+@line w
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+c2c4|Le gambit dame.
+d5c4|Les noirs prennent le pion.
+g1f3|Le cavalier se developpe.
+a7a6|Les noirs gardent b5.
+e2e3|Le pion ouvre le fou f1.
+c8g4|Le fou sort avant e6.
+f1c4|Le fou reprend le pion.
+e7e6|Les noirs ferment le centre.
+h2h3|Le pion chasse le fou.
+g4h5|Le fou reste sur la diagonale d1-h5.
+b1c3|Les blancs developpent.
+b8c6|Le cavalier noir se developpe.
+@quiz startpos d2d4 d7d5 c2c4 d5c4 g1f3 a7a6|e2e3|s
+Gambit dame accepte. Comment preparer la reprise du pion ?
+--
+e3 ouvre le fou f1 qui reprend en c4. Les blancs ont un jeu libre.
+
+@lesson Contre-gambit Albin
+@page
+Le contre-gambit Albin : 1.d4 d5 2.c4 e5. Les noirs offrent un pion pour attaquer le centre blanc et prendre l'espace.
+
+Apres 3.dxe5 d4, le pion d4 gene les blancs. Il restreint la case e2 et c3. Les noirs jouent Nc6, Be6, Qd7 et le grand roque.
+
+Piege de Lasker : apres 4.e3 Bb4+ 5.Bd2? dxe3 6.Bxb4 exf2+ 7.Ke2 fxg1=N+, le pion noir promeut en cavalier avec echec et les noirs gagnent. Les blancs evitent le piege avec 4.Nf3.
+
+Plan des blancs : g3, Bg2 et attaquer le pion d4. Plan des noirs : garder le pion d4 et jouer f6 ou g5 contre e5.
+@line b
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+c2c4|Le gambit dame.
+e7e5|Le contre-gambit Albin.
+d4e5|Les blancs prennent le pion.
+d5d4|Le pion avance et gene les blancs.
+g1f3|Le cavalier se developpe.
+b8c6|Le cavalier presse e5.
+g2g3|Le fou ira en g2.
+c8e6|Le fou se developpe.
+b1d2|Le cavalier se developpe.
+d8d7|La dame se prepare au grand roque.
+f1g2|Le fou vise la grande diagonale.
+e8c8|Les noirs roquent a l'aile dame.
+@line b
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+c2c4|Le gambit dame.
+e7e5|Le contre-gambit Albin.
+d4e5|Les blancs prennent le pion.
+d5d4|Le pion avance et gene les blancs.
+e2e3|Les blancs attaquent d4 trop vite.
+f8b4|Echec ! Le piege de Lasker commence.
+c1d2|Erreur : le fou bloque l'echec.
+d4e3|Les noirs prennent en e3 et ouvrent des lignes.
+d2b4|Les blancs prennent le fou.
+e3f2|Le pion avance avec echec.
+e1e2|Le roi doit bouger.
+f2g1n|Promotion en cavalier avec echec ! Un cavalier fait ce qu'une dame ne fait pas.
+@quiz startpos d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3|b8c6|s
+Albin. Quel coup developpe un cavalier noir ?
+--
+Nc6 presse e5 et soutient d4. C'est le coup naturel du contre-gambit Albin.
+
+@lesson Gambit Budapest
+@page
+Le gambit Budapest : 1.d4 Nf6 2.c4 e5. Les noirs offrent un pion pour jouer vite en attaque. Apres 3.dxe5 Ng4, le cavalier attaque e5.
+
+Ligne principale : 4.Bf4 Nc6 5.Nf3 Bb4+ 6.Nbd2 Qe7 7.a3 Ngxe5 8.Nxe5 Nxe5 9.e3 Bxd2+ 10.Qxd2 d6. Les noirs ont rendu le pion et ont une position active.
+
+Les noirs doivent jouer avec precision. Les blancs ont une position plus facile.
+@line b
+d2d4|Les blancs prennent le centre.
+g8f6|Les noirs attendent.
+c2c4|Les blancs prennent de l'espace.
+e7e5|Le gambit Budapest.
+d4e5|Les blancs prennent le pion.
+f6g4|Le cavalier attaque e5.
+c1f4|Le fou protege e5.
+b8c6|Le cavalier attaque e5.
+g1f3|Le cavalier protege e5.
+f8b4|Echec !
+b1d2|Le cavalier bloque l'echec.
+d8e7|La dame attaque e5.
+a2a3|Le pion attaque le fou.
+g4e5|Le cavalier prend e5.
+f3e5|Les blancs prennent.
+c6e5|Les noirs reprennent.
+e2e3|Le pion se protege.
+b4d2|Le fou echange.
+d1d2|La dame reprend.
+d7d6|Les noirs ont rendu le pion et sont actifs.
+@quiz startpos d2d4 g8f6 c2c4 e7e5 d4e5|f6g4|s
+Budapest. Quel coup noir attaque e5 ?
+--
+Ng4 attaque e5 et prepare Nc6. C'est l'idee du gambit Budapest.
+
+@lesson Gambit Englund
+@page
+Le gambit Englund : 1.d4 e5. Les noirs attaquent d4 tout de suite avec e5. C'est une ouverture risquee. Les blancs ont un avantage avec le bon jeu.
+
+Apres 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4 Qb4+ 5.Bd2 Qxb2 6.Bc3 Bb4 7.Qd2 Bxc3 8.Nxc3 Qb4, les noirs gagnent un pion si les blancs jouent mal. Mais avec 4.Qd5, les blancs evitent le piege.
+
+Pour les noirs : jouer vite et attendre l'erreur. Pour les blancs : developper et ne pas prendre b2 avec le fou.
+@line b
+d2d4|Les blancs prennent le centre.
+e7e5|Le gambit Englund.
+d4e5|Les blancs prennent le pion.
+b8c6|Le cavalier attaque e5.
+g1f3|Le cavalier protege e5.
+d8e7|La dame protege le cavalier et prepare Qb4+.
+c1f4|Un coup naturel : le fou protege e5.
+e7b4|Echec ! La dame attaque b2 et f4.
+f4d2|Le fou bloque l'echec.
+b4b2|La dame prend b2 et attaque a1.
+d2c3|Le fou attaque la dame.
+f8b4|Le fou noir protege la dame.
+d1d2|La dame propose l'echange.
+b4c3|Le fou prend le fou.
+b1c3|Le cavalier reprend.
+b2b4|La dame se retire. Egalite materielle.
+@quiz startpos d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 c1f4|e7b4|s
+Englund. Le fou f4 est un piege. Que jouent les noirs ?
+--
+Qb4+ fait un echec et attaque b2 et f4. Si Bd2 Qxb2, la dame est active mais en danger.
+
+@lesson Gambit Blackmar-Diemer
+@page
+Le gambit Blackmar-Diemer : 1.d4 d5 2.e4 dxe4 3.Nc3 Nf6 4.f3. Les blancs offrent un pion pour ouvrir le jeu et attaquer le roi noir.
+
+Apres 4...exf3 5.Nxf3, les blancs ont un grand avance de developpement. Ils jouent Bd3 ou Bc4, Qe2, puis l'attaque sur h7. Les noirs ont un pion de plus mais doivent trouver les bons coups.
+
+Pour les noirs : jouer Bg4 et e6 pour freiner l'attaque. Pour les blancs : developper vite et viser h7 et f7.
+@line w
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+e2e4|Le gambit Blackmar-Diemer : on offre un pion.
+d5e4|Les noirs prennent le pion.
+b1c3|Le cavalier attaque e4.
+g8f6|Le cavalier garde e4.
+f2f3|Le pion offre un deuxieme pion.
+e4f3|Les noirs prennent le pion.
+g1f3|Le cavalier reprend. Le developpement est rapide.
+c8g4|Le fou cloue le cavalier f3.
+h2h3|Le pion chasse le fou.
+g4f3|Les noirs echangent.
+d1f3|La dame reprend.
+e7e6|Les noirs ferment le centre.
+@quiz startpos d2d4 d7d5 e2e4 d5e4 b1c3 g8f6|f2f3|s
+Blackmar-Diemer. Quel coup lance le gambit ?
+--
+f3 offre un deuxieme pion et ouvre la colonne f. Les blancs developpent vite.
+
+@lesson Gambit Benko
+@page
+Le gambit Benko : 1.d4 Nf6 2.c4 c5 3.d5 b5. Les noirs offrent un pion pour ouvrir les colonnes a et b contre les blancs.
+
+Apres 4.cxb5 a6 5.bxa6 Bxa6 6.Nc3 d6 7.e4 Bxf1 8.Kxf1 g6 9.g3 Bg7 10.Kg2 O-O, les blancs ont un pion de plus mais n'ont plus le roque. Les noirs ont des tours actives et un fou g7 fort.
+
+Idee de strategie : un pion de moins en echange d'une attaque a long terme. Les noirs n'ont pas besoin de rendre le pion.
+@line b
+d2d4|Les blancs prennent le centre.
+g8f6|Les noirs attendent.
+c2c4|Les blancs prennent de l'espace.
+c7c5|Les noirs attaquent d4.
+d4d5|Les blancs gagnent de l'espace.
+b7b5|Le gambit Benko : on offre le pion b.
+c4b5|Les blancs prennent le pion.
+a7a6|Le pion ouvre la colonne a.
+b5a6|Les blancs prennent encore.
+c8a6|Le fou prend a6 et vise f1.
+b1c3|Le cavalier se developpe.
+d7d6|Les noirs ouvrent le fou g7.
+e2e4|Les blancs prennent le centre.
+a6f1|Le fou echange.
+e1f1|Les blancs perdent le roque.
+g7g6|Les noirs preparent Bg7.
+g2g3|Le roi se prepare a aller en g2.
+f8g7|Le fou prend la grande diagonale.
+f1g2|Le roi se met a l'abri.
+e8g8|Les noirs roquent. Compensation a long terme.
+@quiz startpos d2d4 g8f6 c2c4 c7c5 d4d5|b7b5|s
+Benko. Quel coup de pion offre le gambit ?
+--
+b5 offre un pion pour ouvrir les colonnes a et b. Les noirs gagnent des lignes pour leurs tours.
+
+@lesson Examen gambits d4
+@quiz startpos d2d4 d7d5 c2c4 d5c4 g1f3 a7a6|e2e3|s
+Gambit dame accepte. Preparez la reprise.
+--
+e3 prepare Bxc4.
+@line b
+d2d4|Les blancs prennent le centre.
+d7d5|Les noirs aussi.
+c2c4|Le gambit dame.
+e7e5|Le contre-gambit Albin.
+d4e5|Les blancs prennent le pion.
+d5d4|Le pion avance et gene les blancs.
+e2e3|Les blancs attaquent d4 trop vite.
+f8b4|Echec ! Le piege de Lasker commence.
+c1d2|Erreur : le fou bloque l'echec.
+d4e3|Les noirs prennent en e3 et ouvrent des lignes.
+d2b4|Les blancs prennent le fou.
+e3f2|Le pion avance avec echec.
+e1e2|Le roi doit bouger.
+f2g1n|Promotion en cavalier avec echec ! Un cavalier fait ce qu'une dame ne fait pas.
+@quiz startpos d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 g1f3|b8c6|s
+Albin. Developpez.
+--
+Nc6 presse e5.
+@quiz startpos d2d4 g8f6 c2c4 e7e5 d4e5|f6g4|s
+Budapest. Attaquez e5.
+--
+Ng4 attaque e5.
+@quiz startpos d2d4 d7d5 e2e4 d5e4 b1c3 g8f6|f2f3|s
+Blackmar-Diemer. Lancez le gambit.
+--
+f3 offre le deuxieme pion.
+@quiz startpos d2d4 g8f6 c2c4 c7c5 d4d5|b7b5|s
+Benko. Offrez le pion.
+--
+b5 : le gambit Benko.
