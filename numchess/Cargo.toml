@@ -1,0 +1,22 @@
+[workspace]
+members = ["engine", "app"]
+default-members = ["engine"]
+resolver = "2"
+
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+
+[profile.nwa]
+inherits = "release"
+opt-level = "z"
+panic = "abort"
+strip = "symbols"
+debug = false
+overflow-checks = false
+
+[profile.nwa.package.numchess-engine]
+opt-level = 3

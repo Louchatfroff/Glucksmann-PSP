@@ -1,0 +1,16 @@
+[package]
+name = "numchess-app"
+version = "0.1.0"
+edition = "2021"
+license = "FSL-1.1-MIT"
+description = "Appli NumWorks d'echecs"
+publish = false
+
+[[bin]]
+name = "numchess"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+numchess-engine = { path = "../engine" }

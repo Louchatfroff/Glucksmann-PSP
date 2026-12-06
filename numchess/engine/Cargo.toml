@@ -1,0 +1,10 @@
+[package]
+name = "numchess-engine"
+version = "0.1.0"
+edition = "2021"
+license = "FSL-1.1-MIT"
+description = "Moteur d'echecs no_std pour NumWorks"
+publish = false
+
+[lib]
+path = "src/lib.rs"
